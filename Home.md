@@ -1,6 +1,6 @@
 # Welcome to the DeepLearnigCaroloCup wiki!
 
-> The first purpose of this repository is to archive the work form the 2016 CaroloCup. The goal is to now share the learning on machine learning tasks for future CaroloCup teams. 
+> The purpose of this repository is to archive the work form the 2016 CaroloCup for future teams. 
 
 ## Dependencies:
 * Tensorflow version 1.3
