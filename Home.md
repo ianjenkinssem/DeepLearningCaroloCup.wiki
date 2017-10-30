@@ -17,14 +17,15 @@ Download Data Set 1.
 
 
 ## Preparing the dataset before training steps:
-* **Set**`FILEPATH_IMAGE` and `FILEPATH_IMAGE` in createRecord.py
+* Set `FILEPATH_IMAGE` and `FILEPATH_IMAGE` in **createRecord.py**
 * Run **createRecord.py** - creates a new .tfrecord file in dir TFRecord. A TFRecord is a binary file with a set structure.
 
 ## Training steps:
 * Run **train.py** - will read the tfrecord in batches. 
 ## Notes:
-* Training logs and saved model weights will be created in directory: tf_logs
+* Training logs and saved model weights will be created in directory: **tf_logs**
 * Accuracy of model of the test set is displayed on the terminal at the end of the complete training process.
+* Saved Model Accuracy: **72%**.  
 
 
 
