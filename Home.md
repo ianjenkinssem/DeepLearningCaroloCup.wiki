@@ -21,7 +21,9 @@ Download Data Set 1.
 
 ## Training steps:
 * Run **train.py** - will read the tfrecord in batches. 
-training logs and saved model weights will be created in directory: tf_logs
+Training logs and saved model weights will be created in directory: tf_logs
+Accuracy of model of the test set is displayed on the terminal at the end of the complete training process.
+
 
 
  
