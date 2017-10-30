@@ -20,7 +20,8 @@ Download Data Set 1.
 * Run **createRecord.py** - creates a new .tfrecord file in dir TFRecord. A TFRecord is a binary file with a set structure.
 
 ## Training steps:
-* Run **train.py** - will read the tfrecord in batches and pass that a 4-D tensor into the model. 
+* Run **train.py** - will read the tfrecord in batches. 
+training logs and saved model weights will be created in directory: tf_logs
 
 
  
