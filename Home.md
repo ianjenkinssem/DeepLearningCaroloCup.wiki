@@ -17,7 +17,8 @@ Download Data Set 1.
 
 
 ## Preparing the dataset before training steps:
-* Run **createRecord.py** - creates a new .tfrecord file in dir TFRecord. A TFRecord is a binary file with a set structure.**FILEPATH_LABELS** and `FILEPATH_IMAGE`
+* **Set**`FILEPATH_IMAGE` and `FILEPATH_IMAGE` in createRecord.py
+* Run **createRecord.py** - creates a new .tfrecord file in dir TFRecord. A TFRecord is a binary file with a set structure.
 
 ## Training steps:
 * Run **train.py** - will read the tfrecord in batches. 
