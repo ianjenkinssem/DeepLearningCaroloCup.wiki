@@ -1,4 +1,4 @@
-# Welcome to the DeepLearnigCaroloCup wiki!
+# Welcome to the DeepLearningCaroloCup wiki!
 
 > The purpose of this repository is to archive the work form the 2016 CaroloCup for future teams. 
 
